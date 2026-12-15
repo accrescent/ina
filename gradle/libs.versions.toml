@@ -5,7 +5,7 @@
 [versions]
 agp = "9.5.3"
 androidx-test = "1.7.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 junit = "4.13.2"
 
 [libraries]
